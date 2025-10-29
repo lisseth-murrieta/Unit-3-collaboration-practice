@@ -1,0 +1,2 @@
+When do we use 'git pull'? We use git pull when we need to pull in any new changes that were made in the respoitory.
+What changed from our previous way of working? When we were working by our selves, it was confusing. But when we work with partners, we think better and faster.
